@@ -1,0 +1,102 @@
+[
+    {
+        "id": 1,
+        "nombre": "Filamento PLA 1.75mm LukTec - Negro",
+        "descripcion": "Filamento PLA de alta calidad, 1kg, tolerancia ±0.02mm",
+        "precio": 450.00,
+        "stock": 50,
+        "categoria": "Filamentos",
+        "marca": "LukTec",
+        "imagen_url": "pla_negro.jpg"
+    },
+    {
+        "id": 2,
+        "nombre": "Filamento PLA 1.75mm LukTec - Blanco",
+        "descripcion": "Filamento PLA de alta calidad, 1kg",
+        "precio": 450.00,
+        "stock": 45,
+        "categoria": "Filamentos",
+        "marca": "LukTec",
+        "imagen_url": "pla_blanco.jpg"
+    },
+    {
+        "id": 3,
+        "nombre": "Filamento PETG 1.75mm LukTec - Transparente",
+        "descripcion": "Resistente y duradero, ideal para piezas funcionales",
+        "precio": 580.00,
+        "stock": 30,
+        "categoria": "Filamentos",
+        "marca": "LukTec",
+        "imagen_url": "petg.jpg"
+    },
+    {
+        "id": 4,
+        "nombre": "Hotend Completo para Ender 3",
+        "descripcion": "Hotend original para impresoras Ender 3/3 Pro/3 V2",
+        "precio": 350.00,
+        "stock": 20,
+        "categoria": "Refacciones",
+        "marca": "Creality",
+        "imagen_url": "hotend_ender.jpg"
+    },
+    {
+        "id": 5,
+        "nombre": "Cama Magnética Flexible Bambu Lab X1",
+        "descripcion": "Superficie de impresión PEI, tamaño 256x256mm",
+        "precio": 650.00,
+        "stock": 15,
+        "categoria": "Accesorios",
+        "marca": "Bambu Lab",
+        "imagen_url": "cama_bambu.jpg"
+    },
+    {
+        "id": 6,
+        "nombre": "Boquilla Nozzle 0.4mm Anet A8",
+        "descripcion": "Boquilla de latón, compatible con Anet A8 y similares",
+        "precio": 85.00,
+        "stock": 100,
+        "categoria": "Refacciones",
+        "marca": "Anet",
+        "imagen_url": "nozzle.jpg"
+    },
+    {
+        "id": 7,
+        "nombre": "Filamento TPU 1.75mm LukTec - Blanco",
+        "descripcion": "Flexible y elástico, 500g",
+        "precio": 520.00,
+        "stock": 25,
+        "categoria": "Filamentos",
+        "marca": "LukTec",
+        "imagen_url": "tpu.jpg"
+    },
+    {
+        "id": 8,
+        "nombre": "Correa GT2 para Ender 3",
+        "descripcion": "Correa de sincronización de 2 metros",
+        "precio": 120.00,
+        "stock": 40,
+        "categoria": "Refacciones",
+        "marca": "Creality",
+        "imagen_url": "correa.jpg"
+    },
+    {
+        "id": 9,
+        "nombre": "Pantalla Táctil Bambu Lab P1P",
+        "descripcion": "Pantalla de reemplazo con interfaz intuitiva",
+        "precio": 890.00,
+        "stock": 10,
+        "categoria": "Electrónica",
+        "marca": "Bambu Lab",
+        "imagen_url": "pantalla.jpg"
+    },
+    {
+        "id": 10,
+        "nombre": "Filamento ABS 1.75mm LukTec - Gris",
+        "descripcion": "Filamento resistente a altas temperaturas",
+        "precio": 500.00,
+        "stock": 35,
+        "categoria": "Filamentos",
+        "marca": "LukTec",
+        "imagen_url": "abs.jpg"
+    }
+]

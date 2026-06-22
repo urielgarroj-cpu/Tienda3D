@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onix3D - Material y Refacciones para Impresoras 3D</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <img src="img/logo.png" alt="Onix3D Logo" class="logo-img" onerror="this.style.display='none'">
+                    <span>Onix3D</span>
+                </div>
+                <div class="nav-links">
+                    <a href="index.html">Inicio</a>
+                    <span>👤 Hola, Invitado</span>
+                    <a href="#" onclick="alert('Inicia sesión para comprar')">🔐 Iniciar Sesión</a>
+                    <a href="#" onclick="alert('Regístrate para comprar')">📝 Registrarse</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <h1>Bienvenido a Onix3D</h1>
+        <p>Materiales y refacciones para impresoras 3D - Anet, Bambu Lab, Ender</p>
+        
+        <div class="productos-grid" id="productosGrid">
+            <!-- Productos cargados por JavaScript desde JSON -->
+        </div>
+    </div>
+
+    <!-- Carrito Sidebar -->
+    <div id="carritoSidebar" class="carrito-sidebar">
+        <div class="carrito-header">
+            <h3>🛒 Mi Carrito</h3>
+            <span class="close" onclick="toggleCarrito()">&times;</span>
+        </div>
+        <div id="carritoItems" class="carrito-items">
+            <p style="text-align: center; color: #999;">Carrito vacío</p>
+        </div>
+        <div class="carrito-total">
+            <strong>Total:</strong> $<span id="cartTotal">0.00</span> MXN
+        </div>
+        <div style="padding: 20px;">
+            <button class="btn" onclick="finalizarCompra()" style="width: 100%;">✅ Finalizar Compra</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
